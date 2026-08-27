@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafasya Mahathir — Skills &amp; Contact</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="site-header__container">
+            <a href="index.html" class="site-header__brand" aria-label="Beranda">
+                <svg class="site-header__logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M12 0L0 12l12 12 12-12L12 0zm0 4.24L19.76 12 12 19.76 4.24 12 12 4.24z"/>
+                </svg>
+                <span>Rafasya Mahathir</span>
+            </a>
+            <nav class="site-header__nav" aria-label="Navigasi Utama">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="page3.html">About</a></li>
+                    <li><a href="page2.html#skills" aria-current="page">Skills</a></li>
+                    <li><a href="page2.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="skills" data-aos="fade-up" data-aos-duration="700">
+            <span class="section__eyebrow">Kemampuan</span>
+            <h2 class="section__title">My Skills</h2>
+            <p class="section__lead">Fondasi teknis yang sedang saya perdalam di jurusan Software Engineering.</p>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>HTML</h3>
+                    <p class="skill-card__level">Menengah</p>
+                    <div class="skill-card__bar">
+                        <div class="skill-card__fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>CSS</h3>
+                    <p class="skill-card__level">Menengah</p>
+                    <div class="skill-card__bar">
+                        <div class="skill-card__fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p class="skill-card__level">Dasar</p>
+                    <div class="skill-card__bar">
+                        <div class="skill-card__fill" style="width: 65%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="contact" data-aos="fade-up" data-aos-duration="700">
+            <span class="section__eyebrow">Hubungi Saya</span>
+            <h2 class="section__title">Get in Touch</h2>
+            <p class="section__lead">Ada pertanyaan atau ingin kolaborasi? Kirim pesan lewat form ini.</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <form class="contact-form" action="https://formsubmit.co/rafasyamahathir@gmail.com" method="post">
+                        <div class="form-field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="Name" placeholder="Nama kamu..." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="Email" placeholder="Email kamu..." required>
+                        </div>
+                        <div class="form-field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="Message" placeholder="Tulis pesan kamu di sini..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-card contact-info">
+                    <div class="contact-info__item">
+                        <span class="contact-info__icon">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Email</title><path d="M2 4h20v16H2V4zm2 2.5V18h16V6.5l-8 5.5-8-5.5zm.8-.5L12 10.5 19.2 6H4.8z"/></svg>
+                        </span>
+                        <a href="mailto:rafasyamahathir@gmail.com" style="text-decoration:none;">
+                            <span class="contact-info__label">Email</span>
+                            <span class="contact-info__value">rafasyamahathir@gmail.com</span>
+                        </a>
+                    </div>
+                    <div class="contact-info__item">
+                        <span class="contact-info__icon">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.783.297-1.459.717-2.126 1.384S.926 3.356.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.297.784.717 1.459 1.384 2.126.667.666 1.342 1.089 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.784-.297 1.459-.718 2.126-1.384.666-.667 1.089-1.342 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.148-.558-2.913-.297-.784-.718-1.459-1.384-2.126C21.314 1.64 20.64 1.217 19.856.92c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.056 1.17-.249 1.805-.413 2.227-.217.562-.477.96-.896 1.382-.42.419-.819.679-1.381.896-.422.164-1.057.36-2.227.413-1.266.057-1.646.07-4.85.07s-3.585-.015-4.85-.074c-1.17-.056-1.805-.249-2.227-.413-.562-.217-.96-.477-1.382-.896-.419-.42-.679-.819-.896-1.381-.164-.422-.36-1.057-.413-2.227-.057-1.266-.07-1.646-.07-4.85s.015-3.585.074-4.85c.056-1.17.249-1.805.413-2.227.217-.562.477-.96.896-1.382.42-.419.819-.679 1.381-.896.422-.164 1.057-.36 2.227-.413 1.266-.057 1.646-.07 4.85-.07zM12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
+                        </span>
+                        <a href="https://www.instagram.com/rafid_nurwan/" target="_blank" rel="noopener" style="text-decoration:none;">
+                            <span class="contact-info__label">Instagram</span>
+                            <span class="contact-info__value">@rafid_nurwan</span>
+                        </a>
+                    </div>
+                    <div class="contact-info__item">
+                        <span class="contact-info__icon">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Sekolah</title><path d="M12 2 1 8l11 6 9-4.91V17h2V8L12 2zm-7 8.09V15c0 2.21 3.13 4 7 4s7-1.79 7-4v-4.91l-7 3.82-7-3.82z"/></svg>
+                        </span>
+                        <span>
+                            <span class="contact-info__label">Sekolah</span>
+                            <span class="contact-info__value">SMK IDN Boarding School Jonggol</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-centered" role="contentinfo">
+        <div class="footer-centered__container">
+
+            <a href="index.html" class="footer-centered__logo" aria-label="Beranda">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-labelledby="logoFooterTitleSkills">
+                    <title id="logoFooterTitleSkills">Logo Rafasya Mahathir</title>
+                    <path d="M12 0L0 12l12 12 12-12L12 0zm0 4.24L19.76 12 12 19.76 4.24 12 12 4.24z"/>
+                </svg>
+            </a>
+
+            <nav class="footer-centered__nav" aria-label="Navigasi Footer">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="page3.html">About</a></li>
+                    <li><a href="page2.html#skills">Skills</a></li>
+                    <li><a href="page2.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-centered__social" aria-label="Media Sosial">
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/rafid_nurwan/" target="_blank" rel="noopener" aria-label="Instagram Rafasya">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.783.297-1.459.717-2.126 1.384S.926 3.356.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.297.784.717 1.459 1.384 2.126.667.666 1.342 1.089 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.784-.297 1.459-.718 2.126-1.384.666-.667 1.089-1.342 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.148-.558-2.913-.297-.784-.718-1.459-1.384-2.126C21.314 1.64 20.64 1.217 19.856.92c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.056 1.17-.249 1.805-.413 2.227-.217.562-.477.96-.896 1.382-.42.419-.819.679-1.381.896-.422.164-1.057.36-2.227.413-1.266.057-1.646.07-4.85.07s-3.585-.015-4.85-.074c-1.17-.056-1.805-.249-2.227-.413-.562-.217-.96-.477-1.382-.896-.419-.42-.679-.819-.896-1.381-.164-.422-.36-1.057-.413-2.227-.057-1.266-.07-1.646-.07-4.85s.015-3.585.074-4.85c.056-1.17.249-1.805.413-2.227.217-.562.477-.96.896-1.382.42-.419.819-.679 1.381-.896.422-.164 1.057-.36 2.227-.413 1.266-.057 1.646-.07 4.85-.07zM12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:rafasyamahathir@gmail.com" aria-label="Email Rafasya">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Email</title><path d="M2 4h20v16H2V4zm2 2.5V18h16V6.5l-8 5.5-8-5.5zm.8-.5L12 10.5 19.2 6H4.8z"/></svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <p class="footer-centered__copyright">
+                &copy; 2026 Rafasya Mahathir Ridho Nurwana. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, easing: 'ease-out' });
+    </script>
+</body>
+</html>
